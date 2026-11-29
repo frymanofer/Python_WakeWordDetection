@@ -92,6 +92,14 @@ Benefits include:
 3. Use **wake word with speaker verification** when the wake phrase should only trigger for the enrolled user.
 4. Use the **speaker verification gateway** before **STT / ASR / speech to intent** when you want to forward only target-speaker audio downstream.
 
+# 🆕 Commands under a wake word
+
+Give each wake word its own commands: a command listens only for a few seconds after its wake
+word ("Engine" → "Dead slow ahead"), and is ignored when said on its own.
+Example and settings: [example/README.md](example/README.md#commands-under-a-wake-word) ·
+[example/example_wakeword_commands_hierarchy.py](example/example_wakeword_commands_hierarchy.py) ·
+Windows: [example_windows/example_wakeword_commands_hierarchy.py](example_windows/example_wakeword_commands_hierarchy.py)
+
 # 🆕 Speech to text, text to speech and an on-device AI agent
 
 The same library now also includes real-time **speech to text** (25 languages), **text to speech**
