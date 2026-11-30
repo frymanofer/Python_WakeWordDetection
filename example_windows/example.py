@@ -36,7 +36,7 @@ async def main():
          # Add more models here:
         #,
         # {
-        #     "model_path": "models/hey_nexus_model_28_13022025.onnx",
+        #     "model_path": "models/your_second_model.onnx",
         #     "callback_function": detection_callback,
         #     "threshold": 0.9999,
         #     "buffer_cnt": 3
